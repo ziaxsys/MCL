@@ -7,4 +7,4 @@
 
 ## 📢 Data Open-Source on Hugging Face
 
-We are excited to announce that the **Material Comparative Learning dataset** is open-sourced and available on [Hugging Face]([https://huggingface.co/datasets/ustc-zyt/ChemTable](https://huggingface.co/ziaxsys)).  
+We are excited to announce that the **Material Comparative Learning dataset** is open-sourced and available on [Hugging Face]([https://huggingface.co/ziaxsys]).  
