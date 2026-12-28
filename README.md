@@ -1,5 +1,5 @@
 # Material Comparative Learning
-[![Dataset](https://img.shields.io/badge/Hugging_Face-Dataset-teal)](https://huggingface.co/ziaxsys)
+[![Dataset](https://img.shields.io/badge/Dataset-%23FFD14D?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/ziaxsys)
 [![License](https://img.shields.io/badge/%E2%9A%96%EF%B8%8F_LICENSE-CC_BY_4.0-4C8BF5?style=for-the-badge&labelColor=4A4A4A)](https://creativecommons.org/licenses/by/4.0/)
 
 
