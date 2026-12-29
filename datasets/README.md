@@ -17,7 +17,7 @@ snapshot_download(
 print("Download completed!")
 ```
 ### 2: Direct Value Prediction (ablation study of training objective)
-Please download this dataset from the **[HuggingFace Material-Property Comparison Learning](https://huggingface.co/datasets/ziaxsys/direct_value_MCL)**
+Please download this dataset from the **[HuggingFace Direct Value Prediction](https://huggingface.co/datasets/ziaxsys/direct_value_MCL)**
 ```python
 from huggingface_hub import snapshot_download
 
