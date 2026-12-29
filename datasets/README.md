@@ -30,3 +30,19 @@ snapshot_download(
 
 print("Download completed!")
 ```
+
+## 📂  Download the Metallic material classification (MMC) dataset
+
+Before performing the MMC downstream task, download our constructed the MMC dataset from **[Hugging Face](https://huggingface.co/ziaxsys/MMC_MCL)**. 
+```python
+from huggingface_hub import snapshot_download
+
+snapshot_download(
+    repo_id="ziaxsys/MMC_MCL",
+    repo_type="dataset",
+    local_dir="./datasets",
+    local_dir_use_symlinks=False,
+)
+
+print("Download completed!")
+```
