@@ -1,6 +1,6 @@
 ## 🗃️ Download the Instruction-Tuning Datasets
 
-Before fine-tuning the model, download the instruction-tuning datasets from **[Hugging Face](https://huggingface.co/ziaxsys)** .
+Before fine-tuning the model, download our constructed instruction-tuning datasets from **[Hugging Face](https://huggingface.co/ziaxsys)** .
 
 ### 1: Material-Property Comparison Learning (our proposed learning)
 Please download this dataset from the **[HuggingFace Material-Property Comparison Learning](https://huggingface.co/datasets/ziaxsys/material_comparative_learning_MCL)**
