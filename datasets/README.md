@@ -33,7 +33,7 @@ print("Download completed!")
 
 ## 📂  Download the Metallic material classification (MMC) dataset
 
-Before performing the MMC downstream task, download our constructed the MMC dataset from **[Hugging Face](https://huggingface.co/ziaxsys/MMC_MCL)**. 
+Before performing the MMC downstream task, download our constructed the MMC dataset from **[Hugging Face](https://huggingface.co/datasets/ziaxsys/MMC_MCL)**. 
 ```python
 from huggingface_hub import snapshot_download
 
