@@ -1,16 +1,16 @@
 ## 🗃️ Download the Instruction-Tuning Datasets
 
-Before fine-tuning the model, download the instruction-tuning datasets from **[Hugging Face](https://huggingface.co/datasets/ulinnuha/material_comparison)**  and save them to the `./dataset/paired_datasets` directory.
+Before fine-tuning the model, download the instruction-tuning datasets from **[Hugging Face](https://huggingface.co/ziaxsys)** .
 
-### Step 1: Download the datasets
-
+### 1: Material-Property Comparison Learning (our proposed learning)
+Please download this dataset from the **[HuggingFace Material-Property Comparison Learning](https://huggingface.co/datasets/ziaxsys/material_comparative_learning_MCL)**
 ```python
 from huggingface_hub import snapshot_download
 
 snapshot_download(
-    repo_id="ulinnuha/material_comparison",
+    repo_id="ziaxsys/material_comparative_learning_MCL",
     repo_type="dataset",
-    local_dir="./dataset/paired_datasets",
+    local_dir="./datasets",
     local_dir_use_symlinks=False,
 )
 
