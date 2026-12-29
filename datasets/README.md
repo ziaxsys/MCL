@@ -10,13 +10,13 @@ from huggingface_hub import snapshot_download
 snapshot_download(
     repo_id="ziaxsys/material_comparative_learning_MCL",
     repo_type="dataset",
-    local_dir="./datasets",
+    local_dir="./datasets/MCL",
     local_dir_use_symlinks=False,
 )
 
 print("Download completed!")
 ```
-### 2: Direct Value Prediction (ablation study of training objective)
+### 2: Direct Value (DV) Prediction (ablation study of training objective)
 Please download this dataset from the **[HuggingFace Direct Value Prediction](https://huggingface.co/datasets/ziaxsys/direct_value_MCL)**
 ```python
 from huggingface_hub import snapshot_download
@@ -24,7 +24,7 @@ from huggingface_hub import snapshot_download
 snapshot_download(
     repo_id="ziaxsys/direct_value_MCL",
     repo_type="dataset",
-    local_dir="./datasets",
+    local_dir="./datasets/DV",
     local_dir_use_symlinks=False,
 )
 
@@ -40,7 +40,7 @@ from huggingface_hub import snapshot_download
 snapshot_download(
     repo_id="ziaxsys/MMC_MCL",
     repo_type="dataset",
-    local_dir="./datasets",
+    local_dir="./datasets/MMC",
     local_dir_use_symlinks=False,
 )
 
